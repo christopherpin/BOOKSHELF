@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- a green book, face-on: cover, darker spine band, and the page edges at the foot -->
-  <path d="M10 8a6 6 0 0 1 6-6h38v50H16a6 6 0 0 0-6 6z" fill="#27824d"/>
-  <path d="M10 58a6 6 0 0 1 6-6h38v10H16a6 6 0 0 1-6-4z" fill="#e9e9ea"/>
-  <path d="M10 58V8a6 6 0 0 1 6-6h3v50h-3a6 6 0 0 0-6 6z" fill="#1d6439"/>
-  <rect x="27" y="14" width="20" height="3.5" rx="1.75" fill="#bfe3cc"/>
-  <rect x="27" y="22" width="13" height="3.5" rx="1.75" fill="#bfe3cc"/>
-</svg>
